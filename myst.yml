@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: bf0dc1f9-8f16-4764-885a-1ed5e13f249a
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/MillionConcepts/pdrdocs
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
